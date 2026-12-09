@@ -2,7 +2,8 @@ Nombre del proyecto: vallhala landing
 Coder: Felipe Londoño Abad
 Clan: Nakamoto
 Cohorte 8+
-https://github.com/Felipe022911/valhalla-landing-felipe-abad.git
+repositorio: https://github.com/Felipe022911/valhalla-landing-felipe-abad.git
+github pages: https://felipe022911.github.io/valhalla-landing-felipe-abad
 
 -----------------------------------------------------------------
 Análisis y organización

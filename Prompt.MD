@@ -56,3 +56,18 @@ Resumen de lo que me respondió la IA:
 Me armó el script apagando preflight, sumó mis colores y tipografía dentro de la configuración extendida, y dejó una cuadrícula adaptable que pasa de una columna en móvil a tres en pantallas más anchas, resaltando el plan Pro con borde lima y una insignia tipo píldora.
 Qué conservé y qué cambié y por qué :
 Dejé apagado el preflight porque era clave para no perder los espacios ni los tamaños de letra de mi styles.css. También pasé los nombres de los colores en la configuración al inglés (bg-dark, surface, accent, muted) y añadí estilos de enfoque visible en los enlaces de #faq para cumplir bien con la rúbrica.
+-------------------------------------------------------------
+prompt 5 Comparación y aplicación segura de una solución puntual sin romper el código existente
+objetivo:
+Ver si una idea o cambio que me sugieren sirve para mi menú hamburguesa actual (HTML y CSS sin JavaScript, con nombres en inglés, .sr-only, variables --color-* y :focus-visible) y arregla un fallo sin dañar el resto de la página.
+
+prompt exacto: 
+"Actúa como un revisor de código frontend senior especializado en HTML5 semántico, CSS vanilla mobile-first y accesibilidad web. Necesito que compares una solución propuesta contra mi código actual del menú hamburguesa y me indiques cómo aplicarla sin romper lo que ya funciona.
+Enfoque que apliqué:
+Le di el fallo, mis reglas para no dañar lo que ya funciona, los dos códigos para comparar y tres pasos claros para que la respuesta fuera directa y fácil de aplicar.
+
+Resumen de lo que me respondió la IA:
+Revisó la propuesta frente a mis reglas y mi menú, me avisó si metía JS innecesario, pisaba estilos o dañaba el menú en celular o en pantalla grande (@media (min-width: 768px)), me dio el cambio mínimo sin tocar el resto y me dijo cómo probarlo en el navegador o en el validador W3C.
+
+Qué conservé y qué cambié y por qué:
+Dejé mi menú sin JS, mis nombres en inglés y las reglas que ya funcionaban; solo apliqué el ajuste puntual que me sugirió cuando vi que no cambiaba el resto de la página ni chocaba con las reglas del proyecto.
