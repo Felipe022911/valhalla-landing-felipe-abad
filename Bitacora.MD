@@ -46,4 +46,6 @@ momento de comprobacion con el validator: al pasar la pagina por el validator me
 --------------------------------------------------------------------------------
 
 
+donde se equivoco la IA?
 
+la ia llego un punto donde pregunte por como podria incluir los icons de forma que no se vieran como na imagen que tape fondo y me dio la respuesta de usar unos datos creados por defecto los cuales me di cuenta despues al revisar esa seccion cuando la solucion ideal era tomarlos como png y ponerlos en la seccion icons de nuestra carpeta 
