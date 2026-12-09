@@ -2,6 +2,8 @@ Nombre del proyecto: vallhala landing
 Coder: Felipe Londoño Abad
 Clan: Nakamoto
 Cohorte 8+
+https://github.com/Felipe022911/valhalla-landing-felipe-abad.git
+
 -----------------------------------------------------------------
 Análisis y organización
 
@@ -35,6 +37,11 @@ Retos encontrados y cómo los resolvi
 -Contraste y menú fijo en testimonios: En : con apoyo en la ia logre que target dejé las reglas para cambiar también el color de los textos internos de la tarjeta, porque el gris (--color-muted) casi no se leería sobre el fondo lima (--color-accent). Además, agregué scroll-margin-top: 96px en .testimonial-card para que el header fijo arriba no tape la tarjeta al tocar los números
 
 Ajustes visuales y pendientes: Puse aria-label en el botón del menú, quité la flecha nativa de <summary> (list-style: none y ::-webkit-details-marker) reemplazándola por + y − con pseudoelementos y línea abajo, y dejé anotado como pendiente pasar el HTML final por validador, terminar de subir todo a GitHub y GitHub Pages con el README.md y revisar cómo se ve en 320 px, 375 px, 768 px y 1440 px cuando ya estén puestas todas las imágenes.
+
+momento de comprobacion con el validator: al pasar la pagina por el validator me salio el error de que en la linea 51 habian aria labels que no estaban asociadas con un elemento con la ayuda de la ia logre ver cual era el problema y solucione este error
+
+
+
 --------------------------------------------------------------------------------
 
 

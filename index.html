@@ -46,12 +46,12 @@
         <div class="container header-inner">
             <a class="brand-logo" href="#home">Valhalla</a>
 
-            <!-- Truco con checkbox para abrir y cerrar menú en celular sin JavaScript como fue pedido -->
             <input class="menu-toggle sr-only" type="checkbox" id="menu-toggle">
-            <label class="menu-button" for="menu-toggle" aria-label="Abrir menú de navegación">
-                <span></span>
-                <span></span>
-                <span></span>
+            <label class="menu-button" for="menu-toggle">
+                <span class="sr-only">Abrir menú de navegación</span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
             </label>
 
             <nav class="main-nav" aria-label="Navegación principal">
@@ -111,85 +111,85 @@
             </div>
         </section>
 
-<!-- Inicio de la sección de servicios. El 'id' sirve para que al hacer clic en "Servicios" en el menú, la página baje hasta aquí -->
-<section id="services" class="section-block">
+        <!-- Inicio de la sección de servicios. El 'id' sirve para que al hacer clic en "Servicios" en el menú, la página baje hasta aquí -->
+        <section id="services" class="section-block">
 
-    <!-- Contenedor principal: centra el contenido y usa 'two-col' para dividir la pantalla en 2 columnas (izquierda y derecha) -->
-    <div class="container two-col">
+            <!-- Contenedor principal: centra el contenido y usa 'two-col' para dividir la pantalla en 2 columnas (izquierda y derecha) -->
+            <div class="container two-col">
 
-        <!-- COLUMNA 1 (Izquierda): Título y explicación general -->
-        <div>
-            <span class="badge-label">Cómo funciona</span>
-
-            <!-- Título principal de esta sección (usamos h2 porque el h1 es solo para el título principal de toda la página) -->
-            <h2 class="section-title">Acompañamos a equipos en toda Latinoamérica</h2>
-
-            <p class="section-text">
-                Startups, agencias y áreas de TI confían en nosotros para mantener su software sano mientras
-                crecen.
-            </p>
-        </div>
-
-        <!-- COLUMNA 2 (Derecha): Lista de los 3 servicios -->
-        <ul class="services-list">
-
-            <!-- PRIMER SERVICIO: Publicación -->
-            <li class="service-item">
-                <span class="service-icon" aria-hidden="true">
-                    <!-- SVG es un gráfico dibujado con código (no pierde calidad al hacer zoom). 'currentColor' toma el color de letra del CSS -->
-                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
-                        stroke-width="2">
-                        <!-- Dibuja una línea en zigzag tipo pulso cardíaco / actividad -->
-                        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
-                    </svg>
-                </span>
-
+                <!-- COLUMNA 1 (Izquierda): Título y explicación general -->
                 <div>
-                    <h3 class="service-title">Publicación</h3>
-                    <p class="service-desc">Planea, revisa y publica cada versión con controles de calidad
-                        automáticos.</p>
-                </div>
-            </li>
+                    <span class="badge-label">Cómo funciona</span>
 
-            <!-- SEGUNDO SERVICIO: Analítica -->
-            <li class="service-item">
-                <span class="service-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
-                        stroke-width="2">
-                        <!-- Dibuja un círculo y dos líneas adentro (parece un reloj o gráfico circular) -->
-                        <circle cx="12" cy="12" r="9"></circle>
-                        <path d="M12 3v9l6 3"></path>
-                    </svg>
-                </span>
-                <div>
-                    <h3 class="service-title">Analítica</h3>
-                    <p class="service-desc">Mide el rendimiento de tu aplicación y recibe reportes fáciles de
-                        entender.</p>
-                </div>
-            </li>
+                    <!-- Título principal de esta sección (usamos h2 porque el h1 es solo para el título principal de toda la página) -->
+                    <h2 class="section-title">Acompañamos a equipos en toda Latinoamérica</h2>
 
-            <!-- TERCER SERVICIO: Acompañamiento -->
-            <li class="service-item">
-                <span class="service-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
-                        stroke-width="2">
-                        <!-- Dibuja siluetas de dos personas juntas (representa equipo / soporte) -->
-                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                        <circle cx="9" cy="7" r="4"></circle>
-                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-                    </svg>
-                </span>
-                <div>
-                    <h3 class="service-title">Acompañamiento</h3>
-                    <p class="service-desc">Un auditor asignado resuelve tus dudas y revisa contigo cada
-                        hallazgo.</p>
+                    <p class="section-text">
+                        Startups, agencias y áreas de TI confían en nosotros para mantener su software sano mientras
+                        crecen.
+                    </p>
                 </div>
-            </li>
 
-        </ul>
-    </div>
-</section>
+                <!-- COLUMNA 2 (Derecha): Lista de los 3 servicios -->
+                <ul class="services-list">
+
+                    <!-- PRIMER SERVICIO: Publicación -->
+                    <li class="service-item">
+                        <span class="service-icon" aria-hidden="true">
+                            <!-- SVG es un gráfico dibujado con código (no pierde calidad al hacer zoom). 'currentColor' toma el color de letra del CSS -->
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <!-- Dibuja una línea en zigzag tipo pulso cardíaco / actividad -->
+                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                            </svg>
+                        </span>
+
+                        <div>
+                            <h3 class="service-title">Publicación</h3>
+                            <p class="service-desc">Planea, revisa y publica cada versión con controles de calidad
+                                automáticos.</p>
+                        </div>
+                    </li>
+
+                    <!-- SEGUNDO SERVICIO: Analítica -->
+                    <li class="service-item">
+                        <span class="service-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <!-- Dibuja un círculo y dos líneas adentro (parece un reloj o gráfico circular) -->
+                                <circle cx="12" cy="12" r="9"></circle>
+                                <path d="M12 3v9l6 3"></path>
+                            </svg>
+                        </span>
+                        <div>
+                            <h3 class="service-title">Analítica</h3>
+                            <p class="service-desc">Mide el rendimiento de tu aplicación y recibe reportes fáciles de
+                                entender.</p>
+                        </div>
+                    </li>
+
+                    <!-- TERCER SERVICIO: Acompañamiento -->
+                    <li class="service-item">
+                        <span class="service-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <!-- Dibuja siluetas de dos personas juntas (representa equipo / soporte) -->
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </span>
+                        <div>
+                            <h3 class="service-title">Acompañamiento</h3>
+                            <p class="service-desc">Un auditor asignado resuelve tus dudas y revisa contigo cada
+                                hallazgo.</p>
+                        </div>
+                    </li>
+
+                </ul>
+            </div>
+        </section>
 
         <!-- Preguntas frecuentes y boletín -->
         <section id="faq" class="section-block">
